@@ -67,6 +67,7 @@ Right now my main focus is making LLM-based agents actually practical in a produ
 - **[Hybrid RAG with LangGraph](./projects/hybrid-rag-langgraph.md)**: a RAG pipeline built from scratch with Supabase pgvector, hybrid search, a LangGraph retry loop and Gemini answers. [Code on GitHub](https://github.com/prasroku/hybrid-rag-langgraph)
 - **[Outbound Traffic Monitor](./projects/outbound-traffic-monitor.md)**: logs which processes connect to which countries and flags unusual traffic with an anomaly model and per-country baselines. [Code on GitHub](https://github.com/prasroku/outbound-traffic-monitor)
 - **[Holistic Selfie with Gestures](./projects/holistic-selfie-gesture.md)**: draws MediaPipe's face and hand landmarks live from a webcam, and takes a selfie when you hold up an open palm. [Code on GitHub](https://github.com/prasroku/holistic-selfie-gesture)
+- **[HR Assistant for Microsoft 365](./projects/hr-assistant-m365.md)**: a Claude chatbot for HR staff that answers policy questions and handles directory, calendar, email and Teams tasks through MCP servers on Microsoft Graph, with human approval for every action. [Code on GitHub](https://github.com/prasroku/hr-assistant-m365)
 
 **[See all projects →](./projects/index.md)**
 

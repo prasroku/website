@@ -21,6 +21,7 @@ nav:
     - Hybrid RAG with LangGraph: projects/hybrid-rag-langgraph.md
     - Outbound Traffic Monitor: projects/outbound-traffic-monitor.md
     - Holistic Selfie with Gestures: projects/holistic-selfie-gesture.md
+    - HR Assistant for Microsoft 365: projects/hr-assistant-m365.md
   - Contact: contact.md
   - Blog:
     - blog/index.md
