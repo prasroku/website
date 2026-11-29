@@ -157,6 +157,7 @@ Currently focused on **AI-powered test automation** – building intelligent **C
 
 | Award/Certification | Year |
 | :--- | :--- |
+| 🎓 [GitHub Certified: Agentic AI Developer (GH-600)](https://learn.microsoft.com/en-us/users/rohithkumarprasannakumar-8747/credentials/74433bd3cc8f74af) | 2026 |
 | 🏆 Intel Division Recognition Award | 2022 |
 | 🏆 Intel Recognition Award (2x) | 2021–2022 |
 | Fortinet Network Security Expert – Level 1 | 2022 |

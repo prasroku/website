@@ -16,13 +16,16 @@
   <a href="https://linkedin.com/in/rohith-kumar-prasanna-kumar">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
+  <a href="https://learn.microsoft.com/en-us/users/rohithkumarprasannakumar-8747/credentials/74433bd3cc8f74af">
+    <img src="https://img.shields.io/badge/GitHub_Certified-Agentic_AI_Developer-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Certified: Agentic AI Developer">
+  </a>
 </p>
 
 ---
 
 ## About Me
 
-I've spent 9+ years working across cybersecurity, networking, embedded systems, and test engineering. These days I'm at WithSecure in Helsinki (working remotely from Gdańsk) building AI-driven test automation using Claude Agents and AWS Bedrock.
+I've spent 9+ years working across cybersecurity, networking, embedded systems, and test engineering. These days I'm at WithSecure in Helsinki (working remotely from Gdańsk) building AI-driven test automation using Claude Agents and AWS Bedrock. In November 2026 I became a [GitHub Certified: Agentic AI Developer](https://learn.microsoft.com/en-us/users/rohithkumarprasannakumar-8747/credentials/74433bd3cc8f74af) (GH-600).
 
 Before that I was at Intel working on programmable network switches, specifically the Tofino ASIC family up to 25.6 Tbps. That's where I picked up the Intel Division Recognition Award for tracking down a particularly nasty PHV bug.
 
