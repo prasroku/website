@@ -33,6 +33,8 @@ Currently a **Senior AI Engineer at Adtran** – building and shipping LLM/agent
 - **Claude Skills** – Created reusable skills for test environment setup, log analysis, and report generation
 - **Claude Hooks** – Implemented pre-processing and post-processing hooks to inject context, validate outputs, and enforce cost limits
 - **AWS Bedrock** – Claude model integration (Haiku, Sonnet, Opus)
+- **Claude 3P mode** – Claude Desktop in third-party (3P) mode on AWS Bedrock
+- **Azure AI Foundry** – Model access alongside AWS Bedrock
 - **Prompt Optimization** – Token usage reduction, cost per prompt analysis
 - **Cost Optimization** – Reduced API spend by ~20% through prompt caching, response streaming, and efficient hook design
 
@@ -68,13 +70,11 @@ Currently a **Senior AI Engineer at Adtran** – building and shipping LLM/agent
 *Senior Software Engineer in Test – EDR/XDR/EPP Cloud Solution*
 
 - Built a **QA bot** that fetches the ticket number, analyzes the developer's changes, and builds the test automation and manual testing strategy for the changed features
-- Orchestrated **release testing** with **Claude Agents** that prepare the environment and run the scripts to set up Windows machines with EPP installed, taking screenshots along the way, so manual checks are needed only for confirmation
+- Orchestrated **release testing** with **Claude Agents** that prepare the environment and run the scripts to set up Windows machines with EPP installed, taking screenshots along the way, so bugs are caught faster and manual checks are needed only for confirmation
 - Built **Claude Agents** on AWS Bedrock that autonomously update browser environments for OLS testing – eliminated manual intervention and saved ~10 engineer hours/month
 - Developed **Claude Skills** for reusable test automation (environment setup, log parsing, regression summaries) – reduced agent code duplication by ~40%
 - Implemented **Claude Hooks** for pre-processing (inject test data, enforce prompt templates) and post-processing (validate JSON output, cap token usage) – improved reliability and prevented runaway costs
-- Designed **cost-aware prompt templates** that select the Claude model by task complexity (Haiku for simple tasks, Sonnet for complex analysis), cutting API spend by ~20% together with prompt caching and response streaming
-- Created an **automated prompt evaluation pipeline** tracking token usage, cost per test run and output quality across all test agent workflows
-- Developed and deployed **AI-driven predictive quality analysis** models using machine learning to identify potential defects before production, reducing critical bugs by 15%
+- Cut API spend by ~20% with **prompt evaluation** and task-based model selection
 
 **Cloud Testing & Infrastructure:**
 
