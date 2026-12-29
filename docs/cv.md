@@ -55,6 +55,10 @@ Currently a **Senior AI Engineer at Adtran** – building and shipping LLM/agent
 
 - Build and ship LLM/agentic systems, evaluation harnesses, and the Python services around them
 - Work with LLM and MCP gateways (LiteLLM, ContextForge)
+- Built a fail-closed, team-based authorization plugin (Python) and hardened security for an enterprise MCP gateway (IBM ContextForge)
+- Worked on MCP server integrations for security tools (read-only, lab-validated), Salesforce and Workday
+- Lab-tested Claude Desktop in third-party (3P) mode on AWS Bedrock for C-suite use, with a 260+ test pytest suite through a LiteLLM gateway
+- Designed a self-service LLM access platform on AWS Bedrock with budgets and chargeback, with its Terraform foundation started
 
 **Environment:** Python, LiteLLM, ContextForge, AWS Bedrock, Azure AI Foundry, nginx, Terraform, Kubernetes, Docker
 
