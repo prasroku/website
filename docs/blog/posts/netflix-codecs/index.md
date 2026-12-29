@@ -131,6 +131,6 @@ There's also audio (Dolby Atmos, etc.), 4K with HDR, and a whole field of percep
 
 ---
 
-*I work on test automation and cloud infrastructure at WithSecure. Video compression is something I fell into by accident and haven't been able to stop reading about since. If you want to talk about it, I'm on [LinkedIn](https://linkedin.com/in/rohith-kumar-prasanna-kumar) or reachable at [rohith@rohithkumar.dev](mailto:rohith@rohithkumar.dev).*
+*I'm a Senior AI Engineer at Adtran. Video compression is something I fell into by accident and haven't been able to stop reading about since. If you want to talk about it, I'm on [LinkedIn](https://linkedin.com/in/rohith-kumar-prasanna-kumar) or reachable at [rohith@rohithkumar.dev](mailto:rohith@rohithkumar.dev).*
 
 *Rohith*

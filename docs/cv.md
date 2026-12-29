@@ -17,7 +17,7 @@
 
 Award-winning engineer who thrives where hardware meets software. **Intel Division Recognition Award** winner. 9+ years across cybersecurity, networking, and test engineering.
 
-Currently focused on **AI-powered test automation** – building intelligent **Claude Agents** that autonomously maintain browser environments, optimize prompt usage to reduce API costs, and scale cloud testing frameworks.
+Currently a **Senior AI Engineer at Adtran** – building and shipping LLM/agentic systems, evaluation harnesses, and the Python services around them. Previously focused on **AI-powered test automation** at WithSecure – building intelligent **Claude Agents** that autonomously maintained browser environments, optimized prompt usage to reduce API costs, and scaled cloud testing frameworks.
 
 ---
 
@@ -26,8 +26,7 @@ Currently focused on **AI-powered test automation** – building intelligent **C
 | Level | Technologies |
 | :--- | :--- |
 | **EXPERT** | Python, AWS (EC2, S3, Route53, CloudFront, **Bedrock**), **Claude Agents**, **Claude Skills**, **Claude Hooks**, Prompt Engineering, Cost Optimization |
-| **ADVANCED** | C, C++, C#, P4, Docker, Robot Framework, Selenium, Jenkins, Git, Kali Linux |
-| **BEGINNER** | Kubernetes (in progress) |
+| **ADVANCED** | C, C++, C#, P4, Docker, Kubernetes, Terraform, nginx, LiteLLM, ContextForge, Azure AI Foundry, Robot Framework, Selenium, Jenkins, Git, Kali Linux |
 
 ### 🤖 AI & Agentic Automation
 - **Claude Agents** – Built autonomous agents for browser update automation
@@ -40,7 +39,7 @@ Currently focused on **AI-powered test automation** – building intelligent **C
 ### ☁️ Cloud & DevOps
 - **AWS:** EC2, S3, Route53, CloudFront, Bedrock
 - **CI/CD:** Jenkins, Git, GitLab CI
-- **Containers:** Docker, Kubernetes (fundamentals)
+- **Containers:** Docker, Kubernetes
 
 ### 🔐 Security & Networking
 - EDR/XDR, Kali Linux, Metasploit
@@ -51,7 +50,17 @@ Currently focused on **AI-powered test automation** – building intelligent **C
 
 ## Work Experience
 
-#### WithSecure (07.2022 – Present)
+### Adtran (12.2026 – Present)
+*Senior AI Engineer*
+
+- Build and ship LLM/agentic systems, evaluation harnesses, and the Python services around them
+- Work with LLM and MCP gateways (LiteLLM, ContextForge)
+
+**Environment:** Python, LiteLLM, ContextForge, AWS Bedrock, Azure AI Foundry, nginx, Terraform, Kubernetes, Docker
+
+---
+
+### WithSecure (07.2022 – 12.2026)
 *Senior Software Engineer in Test – EDR/XDR/EPP Cloud Solution*
 
 **AI & Agentic Automation:**
