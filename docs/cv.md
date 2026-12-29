@@ -67,19 +67,19 @@ Currently a **Senior AI Engineer at Adtran** – building and shipping LLM/agent
 ### WithSecure (07.2022 – 12.2026)
 *Senior Software Engineer in Test – EDR/XDR/EPP Cloud Solution*
 
-**AI & Agentic Automation:**
-
-- Built **Claude Agents** (AWS Bedrock) that autonomously update browser environments for OLS testing – eliminated manual intervention, saved ~10 engineer hours/month
-- Developed **Claude Skills** for reusable test automation (environment setup, log parsing, regression summary) – reduced agent code duplication by 60%
-- Implemented **Claude Hooks** for pre-processing (inject test data, enforce prompt templates) and post-processing (validate JSON outputs, cap token usage) – improved reliability and prevented runaway costs
-- Designed **cost-aware prompt templates** – dynamically selects Claude model (Haiku for simple tasks, Sonnet for complex analysis) based on task complexity
-- Created **automated prompt evaluation pipeline** – tracks token usage, cost per test run, and output quality
+- Built a **QA bot** that fetches the ticket number, analyzes the developer's changes, and builds the test automation and manual testing strategy for the changed features
+- Orchestrated **release testing** with **Claude Agents** that prepare the environment and run the scripts to set up Windows machines with EPP installed, taking screenshots along the way, so manual checks are needed only for confirmation
+- Built **Claude Agents** on AWS Bedrock that autonomously update browser environments for OLS testing – eliminated manual intervention and saved ~10 engineer hours/month
+- Developed **Claude Skills** for reusable test automation (environment setup, log parsing, regression summaries) – reduced agent code duplication by ~40%
+- Implemented **Claude Hooks** for pre-processing (inject test data, enforce prompt templates) and post-processing (validate JSON output, cap token usage) – improved reliability and prevented runaway costs
+- Designed **cost-aware prompt templates** that select the Claude model by task complexity (Haiku for simple tasks, Sonnet for complex analysis), cutting API spend by ~20% together with prompt caching and response streaming
+- Created an **automated prompt evaluation pipeline** tracking token usage, cost per test run and output quality across all test agent workflows
+- Developed and deployed **AI-driven predictive quality analysis** models using machine learning to identify potential defects before production, reducing critical bugs by 15%
 
 **Cloud Testing & Infrastructure:**
 
-- End-to-end testing of corporate security solutions (EDR/XDR, exchange, SharePoint)
-- Network modelling and anomaly detection (AI-powered)
-- Test automation on AWS (EC2, S3, CloudFront, Route53, Bedrock) and Azure
+- End-to-end testing and automation of corporate solutions: Exchange/SharePoint protection and network anomaly detection (EDR, XDR, EPP, Elements Cloud)
+- Created and maintained testing domains for safe/unsafe environments (AWS: S3, CloudFront, Route53, EC2); tested online security, software updater and browser protection (OPSWAT) across Docker, Azure and vSphere
 - CI/CD maintenance (Jenkins) and Python test frameworks (Pytest, Selenium)
 
 **Environment:** Python, Claude Agents, Claude Skills, Claude Hooks, AWS Bedrock, Docker, Pytest, Jenkins, Git
